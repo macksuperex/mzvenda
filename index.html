@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MZ mack | Marketplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">
+<div class="logo-icon">MZ</div>
+<div class="logo-text">
+<div class="logo-name">mack</div>
+<div class="logo-sub">Marketplace de Moçambique</div>
+</div>
+</div>
+
+<nav>
+<button onclick="openTab('market')">Marketplace</button>
+<button onclick="openTab('weather')">Clima</button>
+<button onclick="openTab('news')">Notícias</button>
+<button onclick="openTab('contact')">Contato</button>
+<button onclick="openTab('account')">Conta</button>
+</nav>
+</header>
+
+<main>
+
+<section id="market" class="tab active">
+<h2>Publicar produto</h2>
+<input id="productName" placeholder="Nome do produto">
+<input id="productPrice" placeholder="Preço em Meticais">
+<input type="file" id="productImage">
+<button onclick="publishProduct()">Publicar</button>
+
+<h2>Produtos</h2>
+<div id="products" class="grid"></div>
+</section>
+
+<section id="weather" class="tab">
+<h2>Clima em Moçambique</h2>
+<div id="weatherBox" class="grid"></div>
+</section>
+
+<section id="news" class="tab">
+<h2>Notícias</h2>
+<div id="newsBox" class="grid"></div>
+</section>
+
+<section id="contact" class="tab">
+<h2>Contato</h2>
+<p>📞 Telefone: <a href="https://wa.me/258858903916" target="_blank">858903916</a></p>
+<p>💬 Clique no número para abrir WhatsApp e falar diretamente.</p>
+</section>
+
+<section id="account" class="tab">
+<h2>Sua conta</h2>
+<input id="username" placeholder="Seu nome">
+<button onclick="createAccount()">Criar conta</button>
+<div id="userInfo"></div>
+</section>
+
+</main>
+
+<footer>
+MZ mack © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
